@@ -12,7 +12,7 @@ This action will download export templates and provide access to the godot binar
 - name: Setup Godot
   uses: solarlabyrinth/action-setup-godot@v3
   with:
-    version: 4.7-stable
+    version: 4.7.2-stable
 
 - name: Build Game
   run: |
@@ -27,7 +27,7 @@ This action will download export templates and provide access to the godot binar
   uses: solarlabyrinth/action-setup-godot@v3
   with:
     # Required. The name of a release from here: https://github.com/godotengine/godot-builds/releases
-    version: 4.7-stable
+    version: 4.7.2-stable
     # Optional. Defaults to false
     csharp: false
     # Optional. Defaults to "godot"
@@ -40,15 +40,10 @@ This action will download export templates and provide access to the godot binar
 
 Any version of 4.X should work, even ones not listed here. These are the versions my test suite runs against by exporting a small Godot project to the following target platforms.
 
-There seems to be an issue with the latest 4.8 beta 3.
-
 | Version      | Windows | Linux | Mac | Windows - C# | Linux - C# | Mac - C# |
 | ------------ | ------- | ----- | --- | ------------ | ---------- | -------- |
-| 4.8-beta3    | ✅      | ✅    | ✅  | ✅           | ✅         | ❌       |
-| 4.8-beta2    | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
-| 4.8-beta1    | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
-| 4.8-dev7     | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
-| 4.7-stable   | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
+| 4.8-rc1      | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
+| 4.7.2-stable | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
 | 4.6.1-stable | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
 | 4.5.1-stable | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
 | 4.4.1-stable | ✅      | ✅    | ✅  | ✅           | ✅         | ✅       |
