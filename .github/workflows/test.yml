@@ -20,8 +20,8 @@ jobs:
             "4.4.1-stable",
             "4.5.1-stable",
             "4.6.1-stable",
-            "4.7-stable",
-            "4.8-beta3",
+            "4.7.2-stable",
+            "4.8-rc1",
           ]
         csharp: [true, false]
         platform: ["Windows", "Linux", "Mac"]
